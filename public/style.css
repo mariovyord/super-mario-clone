@@ -1,15 +1,35 @@
-body {
+* { box-sizing: border-box; }
+
+html, body {
     margin: 0;
     padding: 0;
-    color: rgba(255, 255, 255, 0.87);
-    background-color: #0f0f0f;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #000;
 }
 
-#app {
-    width: 100%;
+#app,
+#game-container {
+    width: 100vw;
     height: 100vh;
+    height: 100svh;
+}
+
+#game-container canvas {
+    display: block;
+    image-rendering: pixelated;
+    touch-action: none;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
     overflow: hidden;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
 }
